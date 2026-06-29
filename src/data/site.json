@@ -1,0 +1,119 @@
+{
+  "navbar": {
+    "logoAlt": "Marketers of India",
+    "ctaButton": "Start Learning",
+    "links": [
+      { "label": "Home", "href": "/" },
+      { "label": "All Courses", "href": "/#courses" },
+      { "label": "About", "href": "/#about" },
+      { "label": "Contact", "href": "/#contact" }
+    ]
+  },
+  "hero": {
+    "badge": "#1 Fully Practical & Job Oriented",
+    "title": "AI Powered Digital Marketing Certification Course",
+    "subtitle": "With 100% Placement Assistance"
+  },
+  "leadForm": {
+    "title": "Get Course Details",
+    "submitButton": "Send Message",
+    "successTitle": "Details received!",
+    "successDesc": "Our team will call you within 24 hours.",
+    "fields": {
+      "name": "Name",
+      "namePlaceholder": "Enter your name",
+      "email": "Email Address",
+      "emailPlaceholder": "Enter your email",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Enter your phone number",
+      "courseInterest": "Course Interest",
+      "coursePlaceholder": "Select course"
+    }
+  },
+  "stats": [
+    { "value": "6500+", "label": "Students Trained" },
+    { "value": "100%", "label": "Placement Rate" },
+    { "value": "450+", "label": "Hiring Partners" },
+    { "value": "12+", "label": "Years Experience" }
+  ],
+  "whyUs": {
+    "title": "Why DigiMegh Institute",
+    "image": "/why-us.png",
+    "imageAlt": "Digital Marketing Course",
+    "features": [
+      "Live Online Course",
+      "2 Months Duration",
+      "Real Industry Projects",
+      "6500+ Students Trained",
+      "100% Placement Assistance",
+      "30+ AI Tools",
+      "One Week Interview Preparation",
+      "Lifetime Membership",
+      "12+ Years of Teaching Experience",
+      "450+ Hiring Partners"
+    ]
+  },
+  "courses": {
+    "sectionTitle": "All Courses"
+  },
+  "courseDetail": {
+    "backLink": "Back to All Courses",
+    "certificateLabel": "Certificate Included",
+    "curriculumTitle": "Course Curriculum",
+    "highlightsTitle": "What You'll Get",
+    "syllabus": {
+      "title": "Want the Full Syllabus?",
+      "description": "Download the complete course syllabus as a PDF.",
+      "button": "Download Syllabus",
+      "successTitle": "Syllabus download starting…",
+      "successDesc": "Your download will begin shortly."
+    },
+    "enrollForm": {
+      "title": "Enroll in This Course",
+      "subtitle": "We'll call you within 24 hours.",
+      "submitButton": "Submit Enrollment →",
+      "fields": {
+        "name": "Name",
+        "namePlaceholder": "Your name",
+        "phone": "Phone",
+        "phonePlaceholder": "Phone number",
+        "email": "Email",
+        "emailPlaceholder": "Your email address",
+        "message": "Message (optional)",
+        "messagePlaceholder": "Any questions?"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "India's Premier Digital Marketing Institute",
+    "copyright": "© 2024 Marketers of India. All rights reserved.",
+    "phone": "+91 86686 57840",
+    "email": "contact@digimegh.com",
+    "downloadButton": "Download Syllabus",
+    "downloadSuccessTitle": "Syllabus download starting…",
+    "downloadSuccessDesc": "Your download will begin shortly.",
+    "social": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "linkedin": "https://linkedin.com"
+    },
+    "quickLinks": [
+      { "label": "Home", "href": "/" },
+      { "label": "All Courses", "href": "/#courses" },
+      { "label": "About", "href": "/#about" },
+      { "label": "Contact", "href": "/#contact" }
+    ],
+    "headings": {
+      "quickLinks": "Quick Links",
+      "talkToExperts": "Talk to our Experts"
+    },
+    "contactForm": {
+      "namePlaceholder": "Name",
+      "emailPlaceholder": "Email",
+      "messagePlaceholder": "Message",
+      "submitButton": "Send Message",
+      "successTitle": "Message sent!",
+      "successDesc": "We'll get back to you within 24 hours."
+    }
+  }
+}

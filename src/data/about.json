@@ -1,0 +1,26 @@
+{
+  "title": "About Us",
+  "paragraphs": [
+    [
+      { "text": "Marketers of India", "bold": true },
+      { "text": " is a modern digital marketing training institute focused on building job-ready digital marketers for the AI era." }
+    ],
+    [
+      { "text": "Our mission is to bridge the gap between traditional learning and real industry skills by providing practical, hands-on training in digital marketing and AI-powered marketing tools." }
+    ],
+    [
+      { "text": "Our training programs are designed to help students, job seekers, entrepreneurs, and freelancers gain real-world marketing experience through live projects, case studies, and practical assignments." }
+    ],
+    [
+      { "text": "At " },
+      { "text": "Marketers of India", "bold": true },
+      { "text": ", we believe that the best way to learn marketing is by doing it, not just studying theory. Our goal is to equip students with the skills, confidence, and industry knowledge required to start a successful career in digital marketing." }
+    ]
+  ],
+  "vision": {
+    "title": "Our Vision",
+    "text": "To build a community of skilled digital marketers who can thrive in the rapidly evolving digital economy. Marketers of India strives to become one of India's most trusted platforms for AI-enabled digital marketing education."
+  },
+  "image": "/why-us.png",
+  "imageAlt": "Marketers of India team collaborating"
+}

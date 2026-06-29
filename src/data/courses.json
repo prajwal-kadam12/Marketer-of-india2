@@ -1,0 +1,165 @@
+[
+  {
+    "id": "ai-digital-marketing",
+    "title": "AI-Powered Digital Marketing Certification",
+    "shortDesc": "Master digital marketing with latest AI tools and strategies.",
+    "fullDesc": "A comprehensive, industry-ready program that covers every pillar of digital marketing — powered by 30+ cutting-edge AI tools. From strategy to execution, you will work on real brand campaigns and walk away with a portfolio that gets you hired.",
+    "duration": "2 Months",
+    "featured": true,
+    "icon": "TrendingUp",
+    "modules": [
+      "Introduction to Digital Marketing & AI",
+      "Search Engine Optimization (SEO)",
+      "Google Ads & PPC Campaigns",
+      "Social Media Marketing",
+      "Content Marketing & AI Writing Tools",
+      "Email Marketing Automation",
+      "Analytics & Reporting",
+      "Interview Preparation & Portfolio Building"
+    ],
+    "highlights": [
+      "30+ AI Tools covered",
+      "100% Placement Assistance",
+      "Live Online Classes",
+      "Real Industry Projects",
+      "Lifetime Membership",
+      "450+ Hiring Partners"
+    ],
+    "instructor": "DigiMegh Expert Faculty",
+    "language": "Hindi & English"
+  },
+  {
+    "id": "seo",
+    "title": "Search Engine Optimization (SEO)",
+    "shortDesc": "Learn to rank websites on top of Google search results.",
+    "fullDesc": "A focused, hands-on SEO course that takes you from beginner to confident practitioner. You will master on-page, off-page, and technical SEO — using the same tools and processes that professional SEO agencies use daily.",
+    "duration": "1 Month",
+    "featured": false,
+    "icon": "Search",
+    "modules": [
+      "SEO Fundamentals & How Search Engines Work",
+      "Keyword Research & Competitive Analysis",
+      "On-Page Optimization",
+      "Technical SEO & Site Audits",
+      "Link Building & Off-Page SEO",
+      "Local SEO",
+      "SEO Tools: Ahrefs, SEMrush, Google Search Console",
+      "Tracking Rankings & Reporting"
+    ],
+    "highlights": [
+      "Tools: Ahrefs, SEMrush, GSC",
+      "Live Website Audits",
+      "100% Practical Training",
+      "Certificate on Completion"
+    ],
+    "instructor": "DigiMegh SEO Faculty",
+    "language": "Hindi & English"
+  },
+  {
+    "id": "social-media-marketing",
+    "title": "Social Media Marketing",
+    "shortDesc": "Grow brand presence across Facebook, Instagram & LinkedIn.",
+    "fullDesc": "Learn to build, manage, and grow social media accounts for brands across Instagram, Facebook, and LinkedIn. This course blends organic strategy with paid advertising to give you a complete picture of social media marketing.",
+    "duration": "1 Month",
+    "featured": false,
+    "icon": "Share2",
+    "modules": [
+      "Social Media Strategy & Planning",
+      "Instagram Marketing (Organic & Ads)",
+      "Facebook Marketing & Meta Ads",
+      "LinkedIn Marketing for B2B",
+      "Content Creation & Canva",
+      "Influencer Marketing",
+      "Community Management",
+      "Analytics & Performance Tracking"
+    ],
+    "highlights": [
+      "Meta Ads Manager Training",
+      "Content Calendar Templates",
+      "Real Brand Case Studies",
+      "Certificate on Completion"
+    ],
+    "instructor": "DigiMegh Social Media Faculty",
+    "language": "Hindi & English"
+  },
+  {
+    "id": "content-marketing",
+    "title": "Content Marketing",
+    "shortDesc": "Create compelling content that drives traffic and sales.",
+    "fullDesc": "A practical content marketing course that teaches you how to plan, create, and distribute content that actually converts. You will learn to write for humans and optimize for search — using AI writing tools to 10x your output.",
+    "duration": "3 Weeks",
+    "featured": false,
+    "icon": "PenLine",
+    "modules": [
+      "Content Strategy & Planning",
+      "Blog Writing & SEO Copywriting",
+      "Video Script Writing",
+      "AI Writing Tools (ChatGPT, Jasper, etc.)",
+      "Content Distribution & Promotion",
+      "Email Newsletters",
+      "Measuring Content ROI"
+    ],
+    "highlights": [
+      "AI Writing Tools Included",
+      "Build a Content Portfolio",
+      "Practical Assignments",
+      "Certificate on Completion"
+    ],
+    "instructor": "DigiMegh Content Faculty",
+    "language": "Hindi & English"
+  },
+  {
+    "id": "ppc-advertising",
+    "title": "Pay-Per-Click Advertising",
+    "shortDesc": "Master Google Ads and Facebook Ads for high ROI.",
+    "fullDesc": "This course gives you a deep, practical understanding of paid advertising on Google and Meta. You will set up, manage, and optimize real campaigns — learning to spend less and earn more with every ad rupee.",
+    "duration": "1 Month",
+    "featured": false,
+    "icon": "MousePointerClick",
+    "modules": [
+      "Introduction to Paid Advertising",
+      "Google Search Ads",
+      "Google Display & YouTube Ads",
+      "Meta (Facebook & Instagram) Ads",
+      "Retargeting Campaigns",
+      "Landing Page Optimization",
+      "Budget & Bid Management",
+      "Reporting & Analytics"
+    ],
+    "highlights": [
+      "Live Campaign Setup",
+      "Google Ads Certification Prep",
+      "Real Ad Spend Training",
+      "Certificate on Completion"
+    ],
+    "instructor": "DigiMegh PPC Faculty",
+    "language": "Hindi & English"
+  },
+  {
+    "id": "email-marketing",
+    "title": "Email Marketing",
+    "shortDesc": "Build lists and create high-converting email campaigns.",
+    "fullDesc": "Learn the fundamentals and advanced tactics of email marketing — from building a quality list to writing emails people actually open and click. You will work with industry-standard tools and automate campaigns that run on autopilot.",
+    "duration": "2 Weeks",
+    "featured": false,
+    "icon": "Mail",
+    "modules": [
+      "Email Marketing Fundamentals",
+      "List Building Strategies",
+      "Writing High-Converting Emails",
+      "Email Automation & Drip Campaigns",
+      "Mailchimp & Other Tools",
+      "A/B Testing",
+      "Deliverability & Spam Avoidance",
+      "Analytics & Optimization"
+    ],
+    "highlights": [
+      "Mailchimp & Automation Tools",
+      "Email Template Design",
+      "Hands-On Campaign Creation",
+      "Certificate on Completion"
+    ],
+    "instructor": "DigiMegh Email Faculty",
+    "language": "Hindi & English"
+  }
+]
